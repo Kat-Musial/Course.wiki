@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text.
@@ -11,7 +15,13 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 Welcome to the Course wiki!
 
